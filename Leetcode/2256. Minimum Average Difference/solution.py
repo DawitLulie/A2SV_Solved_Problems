@@ -19,5 +19,5 @@ class Solution:
                 min_diff = diff
                 result = i
 
-        return result 
+        return result
     
