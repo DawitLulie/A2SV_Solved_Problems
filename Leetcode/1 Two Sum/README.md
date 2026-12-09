@@ -8,7 +8,6 @@
 
 <p>You can return the answer in any order.</p>
 
-
 <p><strong>Example 1:</strong></p>
 <pre>
 Input: nums = [2,7,11,15], target = 9
